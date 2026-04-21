@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Caffiene_Cache
+  description: My sample backend service
+  tags:
+    - nodejs
+    - api
+  annotations:
+    github.com/project-slug: Nilushiya/Caffiene_Cache
+
+spec:
+  type: service
+  lifecycle: development
+  owner: user:guest
